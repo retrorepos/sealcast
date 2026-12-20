@@ -13,7 +13,7 @@ It listens for a socket connection for an AAC ADTS stream (not in an MP4 contain
 - Sends clients a priming buffer and then continues stream real time.
 - Can be used to relay other AAC shoutcast streams.
 
-![sealcast](https://github.com/slipperyseal/sealcast/blob/slippery/doc/sealcast-turnable.jpg "sealcast")
+![sealcast](https://github.com/retrorepos/sealcast/blob/slippery/doc/sealcast-turnable.jpg "sealcast")
 
 I created this project as I wanted to do my own AAC shoutcast broadcasting but couldn't
 find any simple, free solutions (that's not to say they don't exist).
@@ -45,9 +45,6 @@ the AAC ADTS stream...
         ffmpeg -f alsa -ac 4 -ar 48000 -sample_fmt s16 \
                -i default:CARD=U192k -y -c:a libfdk_aac -b:a 96k \
                -f adts -c:a libfdk_aac -b:a 96k -ac 2 tcp://localhost:9999
-
-Ping [slipperyseal](https://twitter.com/slipperyseal) on Twitter if you use sealcast to broadcast and I'll
-listen in if i can.
 
 Enjoy!
 
